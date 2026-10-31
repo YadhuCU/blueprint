@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+.env.local
+*.log
+.tanstack
+
+# Original asset pack (extracted copy lives in assets-src/)
+blueprint-marine-website-assets.zip
