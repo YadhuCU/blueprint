@@ -10,7 +10,7 @@ export const company = {
   name: 'BLUEPRINT MARINE SUPPLY PTE. LTD.',
   shortName: 'Blueprint Marine Supply',
   domain: 'blueprintmarine.com.sg',
-  siteUrl: (env.VITE_SITE_URL as string | undefined)?.replace(/\/$/, '') || 'https://blueprintmarine.com.sg',
+  siteUrl: (env.VITE_SITE_URL as string | undefined)?.replace(/\/$/, '') || 'https://www.blueprintmarine.com.sg',
   location: 'Singapore',
   tagline: 'Your trusted marine safety supply partner',
   summary:

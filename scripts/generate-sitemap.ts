@@ -5,7 +5,7 @@
 import { writeFileSync } from 'node:fs'
 import { categories, products } from '../src/data/catalog.ts'
 
-const site = (process.env.VITE_SITE_URL ?? 'https://blueprintmarine.com.sg').replace(/\/$/, '')
+const site = (process.env.VITE_SITE_URL ?? 'https://www.blueprintmarine.com.sg').replace(/\/$/, '')
 const today = new Date().toISOString().slice(0, 10)
 
 const paths = [
