@@ -105,7 +105,7 @@ export const audiences: Feature[] = [
   { title: 'Ship chandlers and marine suppliers', description: '', icon: Anchor },
   { title: 'Shipping companies and ship owners', description: '', icon: Ship },
   { title: 'Ship management companies', description: '', icon: Building2 },
-  { title: 'Shipyards and offshore companies', description: '', icon: Factory },
+  { title: 'Offshore companies', description: '', icon: Factory },
   { title: 'Marine contractors', description: '', icon: Wrench },
   { title: 'Industrial customers', description: '', icon: Tags },
 ]

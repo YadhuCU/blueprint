@@ -103,7 +103,7 @@ function CategoriesSection() {
           <SectionHeading
             eyebrow="Explore our range"
             title={<span id="categories-heading">Explore Our Product Categories</span>}
-            description="Discover our range of marine safety products and customized identification solutions for shipping, shipyards and industrial applications."
+            description="Discover our range of marine safety products and customized identification solutions for shipping and industrial applications."
           />
           <Link
             to="/products"
