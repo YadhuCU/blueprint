@@ -63,7 +63,7 @@ function ProductsPage() {
 
       <section className="bg-muted py-10 sm:py-14">
         <div className="container-page grid gap-8 lg:grid-cols-[280px_1fr]">
-          <aside className="lg:sticky lg:top-28 lg:self-start">
+          <aside className="lg:sticky lg:top-36 lg:self-start">
             <div className="rounded-xl border bg-white p-4 shadow-card sm:p-5">
               <form role="search" onSubmit={(e) => e.preventDefault()}>
                 <label htmlFor="product-search" className="text-sm font-bold text-navy-900">

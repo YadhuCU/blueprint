@@ -2,23 +2,16 @@ import { Link } from '@tanstack/react-router'
 import { company } from '@/config/site'
 import { cn } from '@/lib/utils'
 
-/** Official logo artwork (mark + wordmark cropped from the supplied logo file). */
+/** Official stacked logo: mark with the company name below it, as in the supplied logo file. */
 export function Logo({ className, onNavigate }: { className?: string; onNavigate?: () => void }) {
   return (
     <Link
       to="/"
       onClick={onNavigate}
-      className={cn('flex shrink-0 items-center gap-2.5 rounded-md', className)}
+      className={cn('block shrink-0 rounded-md', className)}
       aria-label={`${company.name} — Home`}
     >
-      <img src="/images/logo-mark.png" alt="" width={192} height={192} className="size-11 sm:size-12" />
-      <img
-        src="/images/logo-wordmark.png"
-        alt={company.name}
-        width={514}
-        height={110}
-        className="h-[30px] w-auto sm:h-[34px]"
-      />
+      <img src="/images/logo-stacked.webp" alt={company.name} width={412} height={370} className="h-19 w-auto lg:h-24" />
     </Link>
   )
 }

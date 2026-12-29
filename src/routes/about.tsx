@@ -44,13 +44,13 @@ function AboutPage() {
                 marine safety products.
               </p>
               <p>
-                We serve customers across the marine, shipping, shipyard, offshore and industrial sectors, offering
+                We serve customers across the marine, shipping, offshore and industrial sectors, offering
                 products that support identification, signage and customized marking requirements.
               </p>
             </div>
           </div>
           <div className="aspect-[4/3] overflow-hidden rounded-2xl shadow-card-hover">
-            <Picture photo={photos.singaporePort} sizes="(min-width: 1024px) 50vw, 100vw" />
+            <Picture photo={photos.imoSigns} sizes="(min-width: 1024px) 50vw, 100vw" />
           </div>
         </div>
       </section>

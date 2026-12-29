@@ -83,7 +83,7 @@ export const mainNav: NavItem[] = [
   { label: 'Contact Us', to: '/contact' },
 ]
 
-/** Maritime photography (Unsplash licence). Replace with company-provided photography when available. */
+/** Maritime photography (Unsplash and Pexels licences, see README). Replace with company-provided photography when available. */
 export const photos = {
   heroVessel: {
     base: '/images/hero-vessel',
@@ -93,9 +93,9 @@ export const photos = {
     base: '/images/port-cranes',
     alt: 'Container vessel alongside ship-to-shore cranes at a port terminal',
   },
-  singaporePort: {
-    base: '/images/singapore-port',
-    alt: 'Aerial view of container terminal and stacked shipping containers in Singapore',
+  imoSigns: {
+    base: '/images/imo-signs',
+    alt: 'Muster station and lifeboat safety signs on the outside wall of a ship',
   },
   vesselAerial: {
     base: '/images/vessel-aerial',

@@ -132,7 +132,7 @@ function AboutSection() {
         <div className="relative">
           <div aria-hidden className="absolute -bottom-4 -left-4 hidden h-28 w-28 rounded-2xl bg-safety-green sm:block" />
           <div className="relative aspect-[4/3] overflow-hidden rounded-2xl shadow-card-hover">
-            <Picture photo={photos.singaporePort} sizes="(min-width: 1024px) 50vw, 100vw" />
+            <Picture photo={photos.imoSigns} sizes="(min-width: 1024px) 50vw, 100vw" />
           </div>
         </div>
         <div>
@@ -147,7 +147,7 @@ function AboutSection() {
               marine safety products.
             </p>
             <p>
-              We serve customers across the marine, shipping, shipyard, offshore and industrial sectors. Our aim is to
+              We serve customers across the marine, shipping, offshore and industrial sectors. Our aim is to
               make sourcing marine safety and identification products straightforward through a broad product
               selection, customized printing options and a responsive enquiry process.
             </p>

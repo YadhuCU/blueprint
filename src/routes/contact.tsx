@@ -4,7 +4,7 @@ import { EnquiryForm } from '@/components/forms/enquiry-form'
 import { WhatsAppIcon } from '@/components/layout/whatsapp-link'
 import { PageHero } from '@/components/sections/page-hero'
 import { Button } from '@/components/ui/button'
-import { businessMap, company, contactEmails, photos, whatsappHref } from '@/config/site'
+import { businessMap, company, contactEmails, whatsappHref } from '@/config/site'
 import { usePageMeta } from '@/hooks/use-page-meta'
 
 type ContactSearch = { type?: string; product?: string }
@@ -34,7 +34,6 @@ function ContactPage() {
         eyebrow="Contact us"
         title="Let’s Discuss Your Marine Supply Requirements"
         description="Contact our team for product enquiries, customized printing requirements, bulk orders and quotation requests. Provide as much detail as possible so we can understand your requirements."
-        photo={photos.singaporePort}
         crumbs={[{ label: 'Contact Us' }]}
       />
 

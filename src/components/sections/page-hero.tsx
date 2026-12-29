@@ -7,7 +7,7 @@ import { Eyebrow } from './section-heading'
 
 export type Crumb = { label: string; to?: LinkProps['to']; params?: LinkProps['params'] }
 
-/** Inner-page banner: navy panel with maritime photography fading in on the right. */
+/** Inner-page banner: navy panel, with maritime photography fading in on the right when `photo` is set. */
 export function PageHero({
   title,
   description,
@@ -19,19 +19,23 @@ export function PageHero({
   title: ReactNode
   description?: ReactNode
   eyebrow?: string
-  photo: Photo
+  photo?: Photo
   crumbs?: Crumb[]
   children?: ReactNode
 }) {
   return (
     <section className="relative isolate overflow-hidden bg-navy-900 text-white">
-      <div className="absolute inset-0 -z-10 md:left-[38%]">
-        <Picture photo={photo} sizes="(min-width: 768px) 62vw, 100vw" priority />
-      </div>
-      <div
-        aria-hidden
-        className="absolute inset-0 -z-10 bg-navy-900/85 md:bg-transparent md:bg-[linear-gradient(90deg,var(--color-navy-900)_38%,rgb(11_44_85/0.85)_55%,rgb(11_44_85/0.35)_100%)]"
-      />
+      {photo && (
+        <>
+          <div className="absolute inset-0 -z-10 md:left-[38%]">
+            <Picture photo={photo} sizes="(min-width: 768px) 62vw, 100vw" priority />
+          </div>
+          <div
+            aria-hidden
+            className="absolute inset-0 -z-10 bg-navy-900/85 md:bg-transparent md:bg-[linear-gradient(90deg,var(--color-navy-900)_38%,rgb(11_44_85/0.85)_55%,rgb(11_44_85/0.35)_100%)]"
+          />
+        </>
+      )}
       <div className="container-page py-12 sm:py-16 lg:py-20">
         {crumbs && (
           <nav aria-label="Breadcrumb" className="mb-5">

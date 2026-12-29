@@ -71,7 +71,7 @@ function ProductPage() {
 
       <section className="bg-white py-10 sm:py-14">
         <div className="container-page grid gap-10 lg:grid-cols-2 lg:gap-14">
-          <div className="overflow-hidden rounded-2xl border shadow-card lg:sticky lg:top-28 lg:self-start">
+          <div className="overflow-hidden rounded-2xl border shadow-card lg:sticky lg:top-36 lg:self-start">
             <ProductVisual art={product.art} image={product.image} label={`${product.name} illustration`} className="aspect-[4/3] h-auto" />
           </div>
 

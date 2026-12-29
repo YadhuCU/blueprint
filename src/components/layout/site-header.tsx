@@ -33,7 +33,7 @@ export function SiteHeader() {
       >
         Skip to content
       </a>
-      <div className="container-page flex h-[72px] items-center justify-between gap-4 lg:h-20">
+      <div className="container-page flex h-[92px] items-center justify-between gap-4 lg:h-28">
         <Logo />
 
         <nav aria-label="Main" className="hidden lg:block">

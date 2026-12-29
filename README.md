@@ -52,6 +52,8 @@ Map embed: set `businessMap.address` / `businessMap.embedUrl` in `src/config/sit
 
 ## Image credits
 
-Maritime photography in `public/images/*.webp` is from Unsplash (Unsplash Licence) and should be
-replaced with company-provided photography when available. Logo files are cropped from the supplied
-official logo (`assets-src/.../blueprint-marine-logo.jpg`).
+Maritime photography in `public/images/*.webp` is from Unsplash (Unsplash Licence), except
+`imo-signs-*.webp`, which is from Pexels (Pexels Licence, https://www.pexels.com/photo/8266778/)
+with third-party brand marks retouched out. Replace with company-provided photography when available.
+`logo-stacked.webp` is the supplied official logo (`assets-src/.../blueprint-marine-logo.jpg`) with
+its background made transparent.

@@ -11,11 +11,10 @@ export function SiteFooter() {
         <div>
           <Link
             to="/"
-            className="inline-flex items-center gap-2.5 rounded-lg bg-white p-3 pr-4"
+            className="inline-block rounded-lg bg-white p-4"
             aria-label={`${company.name} — Home`}
           >
-            <img src="/images/logo-mark.png" alt="" width={192} height={192} className="size-11" loading="lazy" />
-            <img src="/images/logo-wordmark.png" alt={company.name} width={514} height={110} className="h-7 w-auto" loading="lazy" />
+            <img src="/images/logo-stacked.webp" alt={company.name} width={412} height={370} className="h-28 w-auto" loading="lazy" />
           </Link>
           <p className="mt-5 max-w-sm text-sm leading-relaxed text-navy-200">{company.summary}</p>
         </div>
