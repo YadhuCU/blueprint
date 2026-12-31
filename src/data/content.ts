@@ -2,8 +2,6 @@ import type { LucideIcon } from 'lucide-react'
 import {
   Anchor,
   Boxes,
-  Building2,
-  Factory,
   Globe2,
   Layers,
   PackageSearch,
@@ -14,7 +12,6 @@ import {
   Sticker,
   Tags,
   Type,
-  Wrench,
   ClipboardList,
   MailCheck,
 } from 'lucide-react'
@@ -103,10 +100,6 @@ export const howItWorks: Step[] = [
 
 export const audiences: Feature[] = [
   { title: 'Ship chandlers and marine suppliers', description: '', icon: Anchor },
-  { title: 'Shipping companies and ship owners', description: '', icon: Ship },
-  { title: 'Ship management companies', description: '', icon: Building2 },
-  { title: 'Offshore companies', description: '', icon: Factory },
-  { title: 'Marine contractors', description: '', icon: Wrench },
   { title: 'Industrial customers', description: '', icon: Tags },
 ]
 

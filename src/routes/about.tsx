@@ -95,7 +95,7 @@ function AboutPage() {
             title={<span id="serve-heading">Who We Serve</span>}
             description="We work with businesses across the marine, shipping and industrial sectors in Singapore and overseas."
           />
-          <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-10 grid gap-4 sm:grid-cols-2">
             {audiences.map((a) => (
               <li key={a.title} className="flex items-center gap-4 rounded-xl border bg-white p-5 shadow-card">
                 <span className="flex size-12 shrink-0 items-center justify-center rounded-lg bg-navy-50">
